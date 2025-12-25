@@ -1,0 +1,213 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: #E9EDF2;
+    min-width: 100vw;
+    min-height: 100vh;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background-color: #fff;
+    width: 800px;
+    padding: 20px 20px;
+    margin-top: 20px;
+    border-radius: 7px;
+}
+
+.card-header {
+    font-size: 18px;
+    font-weight: 700;
+    color: #555;
+}
+
+.card-cont {
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-sub-cont {
+    display: flex;
+    width: 50%;
+    padding: 15px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.card-input, .card-per-input {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+    margin-top: 1rem;
+    font-size: 15px;
+    justify-content: center;
+    padding: 10px 9px;
+    margin: 5px 5px 5px 0;
+    border-radius: 5px;
+    border: 1px solid #e3e3e3;
+}
+
+.review-card-input {
+    border: none;
+}
+
+.card-input:focus, .card-per-input:focus {
+    outline: none;
+}
+
+.card-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #555;
+}
+
+.card-per-label, .card-per-input {
+    margin-left: 20px;
+}
+
+.input-btn {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    margin-top: 1rem;
+    font-size: 15px;
+    justify-content: center;
+    padding: 10px 20px;
+    margin: 5px 5px 5px 0;
+    border-radius: 6px;
+    background-color: #1663FF;
+    color: #efefef;
+    border: none;
+    margin-top: 30px;
+}
+
+.header-cont {
+    font-size: 30;
+    font-weight: 700;
+    color: #444;
+    width: 900px;
+}
+
+.action-btn {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    margin-top: 1rem;
+    font-size: 15px;
+    justify-content: center;
+    padding: 15px 0px;
+    margin: 7px 7px;
+    border-radius: 6px;
+    background-color: #1663FF;
+    color: #efefef;
+    border: none;
+    margin-top: 30px;
+    width: 45%;
+    cursor: pointer;
+}
+
+.action-ok-btn {
+    background-color: #d7ffe0;
+    color: #0F7A3A;
+    font-weight: 700;
+}
+
+.action-ng-btn {
+    background-color: #ffd5d5;
+    color: #A61B1B;
+    font-weight: 700;
+}
+
+.input-value {
+    font-weight: 800;
+}
+
+
+.nav {
+    display: flex;
+    width: 100%;
+    height: 66px;
+    position: fixed;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    top: 0;
+    left: 0;
+    background-color: #fff;
+    box-shadow: 0px 0px 10px 1px rgba(0, 0, 0, 0.055);
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-container>img {
+    width: 40px;
+    height: auto;
+    border-radius: 2px;
+}
+
+.nav-cont {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-cont-option {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #444;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.loading-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    /* Apply the backdrop-filter for the blur effect */
+    backdrop-filter: blur(5px);
+    /* Adjust the blur radius as needed */
+    -webkit-backdrop-filter: blur(5px);
+    /* For Webkit-based browsers */
+
+    /* Add a semi-transparent background to make the blur visible */
+    background-color: rgba(255, 255, 255, 0.3);
+    /* White with 30% opacity */
+
+    /* Style the content within the overlay */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
